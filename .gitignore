@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.ipynb_checkpoints/
+work/
+freshdistill_v2_local/
+*.pt
+*.pth
+*.npz
+*.bundle
+*.zip
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/main.pdf
+.DS_Store
